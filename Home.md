@@ -4,7 +4,7 @@ Here you will find all documentation and relevant information about the smartLig
 There are two sections- software section and hardware section. This help readers to understand clearly.
 
 # **SMART LIGHT**
-A QT GUI based adaptive light application.
+_A QT GUI based adaptive light application._
 
 ## Project Introduction
 The purpose of the project is to design a smart light that could be interesting to play with(RGB LED on GUI) and adaptive to the environment - when environment is bright, smart light is supposed to be dark so that saving power. When environment is dark, smart light is designed to be bright so that offering light source.
