@@ -1,4 +1,4 @@
-#Project Introduction
+# Project Introduction
 The purpose of the project is to design a smart light that could be interesting to play with(RGB LED on GUI) and adaptive to the environment - when environment is bright, smart light is supposed to be dark so that saving power. When environment is dark, smart light is designed to be bright so that offering light source.
 
 The main components of the project is ambient light sensor, QT GUI programming and RGB LED light control circuit. In QT GUI , there are 3 knobs with 3 thermometer to indicate the LED colours and intensity. By dragging the specific knob, related colour intensity of LED could be modified immediately. Moreover, ambient light sensor opt3001 is chosen for retrieving environment light intensity as LUX and then send to QT GUI on raspberry pi as threshold. This adaptive threshold limit the maximum intensity to achieve the goal
