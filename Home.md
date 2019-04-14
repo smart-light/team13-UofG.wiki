@@ -13,5 +13,5 @@ The main components of the project is ambient light sensor, QT GUI programming a
 
 _Wang Xiao_ is responsible for the PCB schematic design, PCB routing and fabrication. _Ruigang_ Chen is responsible for the ambient light sensor, QT GUI and LED control programming. The time is allocated more or less equally as hardware and software. PCB were prepared patiently to make sure programming properly and program in c++ is properly organised.
 
-### Overview 
+### **Overview** 
 
